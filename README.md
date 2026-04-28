@@ -70,7 +70,7 @@ You can download our model [weights](https://pan.baidu.com/s/12cG1_o9G8qwkQLKm7B
 Clone the repository (requires git):
 
 ```bash
-git clone https://github.com/song2yu/Mono2Stereo.git
+git clone [https://github.com/song2yu/Mono2Stereo.git](https://github.com/hcrisCopy/Mono2Stereo_Test.git)
 cd mono2stereo
 ```
 
